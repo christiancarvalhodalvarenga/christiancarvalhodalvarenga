@@ -23,10 +23,8 @@ Je construis des outils web concrets pour des besoins sénégalais : réservatio
 
 ### Formation et certifications
 
-| | |
-|---|---|
-| **Licence Big Data** | Dakar Institute of Technology (DIT), Dakar · en cours |
-| **Certificat Python Basics** | Dakar Institute of Technology (DIT) · juillet 2026 |
+- **Licence Big Data** · Dakar Institute of Technology (DIT), Dakar · en cours
+- **Certificat Python Basics** · Dakar Institute of Technology (DIT) · juillet 2026
 
 ---
 
