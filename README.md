@@ -25,7 +25,7 @@ Je construis des outils web concrets pour des besoins sénégalais : réservatio
 
 | Projet | Description | Stack |
 |---|---|---|
-| [**SenTransport**](https://github.com/christiancarvalhodalvarenga/sentransport) | Plateforme de réservation de billets de car interurbains au Sénégal : choix du siège, paiement Wave / Orange Money, espace admin, assistant IA. | PHP · MySQL · XAMPP · JS |
+| [**SenTransport**](https://github.com/christiancarvalhodalvarenga/sentransport) | Plateforme de réservation de billets de car interurbains au Sénégal : choix du siège, paiement Wave / Orange Money, espace d'administration. | PHP · MySQL · XAMPP · JS |
 | [**TerangaFlow**](https://github.com/christiancarvalhodalvarenga/terangaflow) | Site et tableau de bord d'une agence d'automatisation IA basée à Dakar : demandes d'audit, prise de rendez-vous, devis, suivi clients. [Site en ligne](https://terangaflow-alpha.vercel.app) | HTML/CSS/JS · Supabase · Vercel |
 | **Kalonso** *(bientôt en ligne)* | Projet de vidéos générées par IA. | IA générative · Vidéo |
 
