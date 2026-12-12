@@ -1,7 +1,7 @@
 <h1 align="center">Christian Carvalho d'Alvarenga</h1>
 <p align="center">
   <b>Développeur web & automatisation IA · Fondateur de TerangaFlow · Dakar, Sénégal</b><br>
-  Étudiant en NSI (informatique) et LLCE anglais · racines sénégalaises et portugaises
+  Étudiant en Licence Big Data au Dakar Institute of Technology (DIT) · racines sénégalaises et portugaises
 </p>
 
 <p align="center">
@@ -15,9 +15,18 @@
 
 Je construis des outils web concrets pour des besoins sénégalais : réservation en ligne, paiement mobile (Wave, Orange Money), automatisations et agents IA pour les entreprises. Je m'intéresse particulièrement à la data science et à l'usage de l'IA pour créer de la valeur réelle.
 
-- Actuellement : je développe **TerangaFlow**, automatisations n8n et agents IA pour les entreprises sénégalaises
+- Actuellement : en Licence Big Data au **Dakar Institute of Technology (DIT)**, et je développe **TerangaFlow**, automatisations n8n et agents IA pour les entreprises sénégalaises
 - J'apprends : la data science, les agents IA, la production vidéo par IA
 - Disponible pour : stages, projets web, collaborations autour de l'IA
+
+---
+
+### Formation et certifications
+
+| | |
+|---|---|
+| **Licence Big Data** | Dakar Institute of Technology (DIT), Dakar · en cours |
+| **Certificat Python Basics** | Dakar Institute of Technology (DIT) · juillet 2026 |
 
 ---
 
