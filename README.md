@@ -1,21 +1,57 @@
-# ✨ Welcome to my profile!:
- I am a 17-year-old student (turning 18 this February 🎂) with a deep passion for technology.  <br>Representing my Senegalese and Portuguese roots, I bridge the analytical rigor of Computer Science (NSI) with the global perspective of English Literature & Culture (LLCE).br><br>🔹 Focus : Data Science <br>🔹 Ambition : Leveraging data to create meaningful value..<br><br>---<br>« Always learning, one commit at a time. »
+<h1 align="center">Christian Carvalho d'Alvarenga</h1>
+<p align="center">
+  <b>Développeur web & automatisation IA · Fondateur de TerangaFlow · Dakar, Sénégal</b><br>
+  Étudiant en NSI (informatique) et LLCE anglais · racines sénégalaises et portugaises
+</p>
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cj.carvalho14) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@christiçanjcd14) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Cj.carvalho) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=christiancarvalhodalvarenga&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=christiancarvalhodalvarenga&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=christiancarvalhodalvarenga&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="https://instagram.com/cj.carvalho14"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://x.com/Cj.carvalho"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X"></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=christiancarvalhodalvarenga&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### À propos
+
+Je construis des outils web concrets pour des besoins sénégalais : réservation en ligne, paiement mobile (Wave, Orange Money), automatisations et agents IA pour les entreprises. Je m'intéresse particulièrement à la data science et à l'usage de l'IA pour créer de la valeur réelle.
+
+- Actuellement : je développe **TerangaFlow**, automatisations n8n et agents IA pour les entreprises sénégalaises
+- J'apprends : la data science, les agents IA, la production vidéo par IA
+- Disponible pour : stages, projets web, collaborations autour de l'IA
+
+---
+
+### Projets phares
+
+| Projet | Description | Stack |
+|---|---|---|
+| [**SenTransport**](https://github.com/christiancarvalhodalvarenga/sentransport) | Plateforme de réservation de billets de car interurbains au Sénégal : choix du siège, paiement Wave / Orange Money, espace admin, assistant IA. | PHP · MySQL · XAMPP · JS |
+| [**TerangaFlow**](https://github.com/christiancarvalhodalvarenga/terangaflow) | Site et tableau de bord d'une agence d'automatisation IA basée à Dakar : demandes d'audit, prise de rendez-vous, devis, suivi clients. [Site en ligne](https://terangaflow-alpha.vercel.app) | HTML/CSS/JS · Supabase · Vercel |
+| **Kalonso** *(bientôt en ligne)* | Projet de vidéos générées par IA. | IA générative · Vidéo |
+
+---
+
+### Compétences
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### Statistiques GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=christiancarvalhodalvarenga&show_icons=true&theme=dark&hide_border=true" alt="Statistiques">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=christiancarvalhodalvarenga&layout=compact&theme=dark&hide_border=true" alt="Langages">
+</p>
+
+<p align="center"><i>« Toujours apprendre, un commit à la fois. »</i></p>
